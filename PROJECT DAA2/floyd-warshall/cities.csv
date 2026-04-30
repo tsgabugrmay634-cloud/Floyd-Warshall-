@@ -1,0 +1,289 @@
+from,to,distance_km
+Addis Ababa,Dire Dawa,225
+Addis Ababa,Ambo,625
+Addis Ababa,Goba,566
+Addis Ababa,Yirgalem,86
+Addis Ababa,Shashamane,868
+Dire Dawa,Mekelle,438
+Dire Dawa,Addis Ababa,207
+Dire Dawa,Finote Selam,484
+Dire Dawa,Gore,316
+Dire Dawa,Arba Minch,136
+Dire Dawa,Tepi,398
+Mekelle,Gondar,171
+Mekelle,Moyale,931
+Mekelle,Axum,433
+Mekelle,Moyale,435
+Mekelle,Woldia,912
+Mekelle,Shashemene,794
+Gondar,Hawassa,74
+Gondar,Woldia,348
+Gondar,Debre Birhan,287
+Gondar,Dembi Dolo,609
+Gondar,Bahir Dar,891
+Gondar,Gambela,765
+Hawassa,Bahir Dar,182
+Hawassa,Bishoftu,692
+Hawassa,Ziway,967
+Hawassa,Negele,521
+Hawassa,Shashemene,151
+Hawassa,Shashamane,67
+Bahir Dar,Dessie,125
+Bahir Dar,Mekelle,69
+Bahir Dar,Butajira,705
+Bahir Dar,Ambo,973
+Bahir Dar,Negele,813
+Bahir Dar,Gimbi,593
+Dessie,Jimma,181
+Dessie,Dilla,935
+Dessie,Gimbi,196
+Dessie,Shire,743
+Dessie,Gore,993
+Dessie,Debre Birhan,120
+Jimma,Jijiga,452
+Jimma,Hosaena,888
+Jimma,Woliso,294
+Jimma,Gambela,811
+Jimma,Wolkite,537
+Jijiga,Shashamane,179
+Jijiga,Axum,540
+Jijiga,Goba,896
+Jijiga,Asella,925
+Jijiga,Asella,257
+Jijiga,Wolkite,313
+Shashamane,Bishoftu,156
+Shashamane,Shashemene,143
+Shashamane,Shashemene,699
+Shashamane,Yabelo,218
+Shashamane,Arba Minch,849
+Bishoftu,Sodo,489
+Bishoftu,Jinka,809
+Bishoftu,Yabelo,872
+Bishoftu,Addis Ababa,883
+Bishoftu,Konso,514
+Bishoftu,Dire Dawa,243
+Sodo,Arba Minch,482
+Sodo,Asella,200
+Sodo,Gambela,561
+Sodo,Gore,435
+Sodo,Lalibela,359
+Arba Minch,Hosaena,93
+Arba Minch,Negele,790
+Arba Minch,Negele,649
+Arba Minch,Dembi Dolo,454
+Arba Minch,Konso,995
+Arba Minch,Butajira,895
+Hosaena,Wolkite,90
+Hosaena,Kombolcha,121
+Hosaena,Shashamane,512
+Hosaena,Debre Birhan,752
+Hosaena,Moyale,997
+Wolkite,Dilla,310
+Wolkite,Shashamane,434
+Wolkite,Negele,664
+Wolkite,Gondar,251
+Wolkite,Gore,528
+Wolkite,Bonga,123
+Dilla,Yirgalem,453
+Dilla,Jimma,902
+Dilla,Dembi Dolo,992
+Dilla,Metu,476
+Dilla,Konso,810
+Dilla,Axum,851
+Yirgalem,Asella,94
+Yirgalem,Goba,141
+Yirgalem,Adwa,648
+Yirgalem,Adwa,839
+Yirgalem,Dilla,892
+Yirgalem,Dessie,848
+Asella,Adama,80
+Asella,Gimbi,572
+Asella,Metu,372
+Asella,Dembi Dolo,694
+Asella,Woliso,600
+Asella,Axum,830
+Adama,Ambo,243
+Adama,Axum,538
+Adama,Dilla,913
+Adama,Woldia,962
+Adama,Adwa,381
+Adama,Jinka,767
+Ambo,Nekemte,158
+Ambo,Jinka,126
+Ambo,Asella,313
+Ambo,Dire Dawa,877
+Ambo,Shashemene,781
+Ambo,Jijiga,892
+Nekemte,Gimbi,356
+Nekemte,Debre Birhan,546
+Nekemte,Dessie,472
+Nekemte,Adwa,899
+Nekemte,Hawassa,200
+Nekemte,Negele,158
+Gimbi,Dembi Dolo,384
+Gimbi,Mekelle,657
+Gimbi,Dire Dawa,849
+Gimbi,Mekelle,430
+Gimbi,Adama,882
+Gimbi,Woldia,230
+Dembi Dolo,Gambela,446
+Dembi Dolo,Lalibela,219
+Dembi Dolo,Debre Birhan,149
+Dembi Dolo,Asella,557
+Dembi Dolo,Mizan Teferi,190
+Gambela,Metu,220
+Gambela,Jimma,403
+Gambela,Shashemene,965
+Gambela,Adama,406
+Gambela,Jinka,828
+Metu,Gore,221
+Metu,Jinka,909
+Metu,Hawassa,447
+Metu,Axum,211
+Metu,Gimbi,641
+Metu,Adwa,630
+Gore,Tepi,456
+Gore,Ambo,624
+Gore,Adwa,197
+Gore,Jijiga,176
+Gore,Metu,58
+Gore,Mizan Teferi,452
+Tepi,Mizan Teferi,375
+Tepi,Yabelo,357
+Tepi,Kombolcha,284
+Tepi,Bishoftu,633
+Tepi,Metu,455
+Tepi,Axum,305
+Mizan Teferi,Bonga,299
+Mizan Teferi,Gore,959
+Mizan Teferi,Gimbi,441
+Mizan Teferi,Metu,223
+Mizan Teferi,Shashamane,722
+Bonga,Woliso,250
+Bonga,Dembi Dolo,169
+Bonga,Bahir Dar,966
+Bonga,Tepi,684
+Bonga,Butajira,368
+Bonga,Lalibela,823
+Woliso,Butajira,248
+Woliso,Shire,787
+Woliso,Ambo,195
+Woliso,Jimma,278
+Woliso,Jimma,232
+Woliso,Nekemte,198
+Butajira,Ziway,494
+Butajira,Ambo,80
+Butajira,Moyale,460
+Butajira,Moyale,76
+Butajira,Woldia,800
+Butajira,Dembi Dolo,451
+Ziway,Shashemene,156
+Ziway,Tepi,363
+Ziway,Asella,275
+Ziway,Shire,348
+Ziway,Woliso,399
+Ziway,Asella,629
+Shashemene,Goba,430
+Shashemene,Mekelle,950
+Shashemene,Debre Markos,299
+Shashemene,Humera,819
+Shashemene,Addis Ababa,139
+Goba,Robe,400
+Goba,Shashemene,54
+Goba,Konso,631
+Goba,Finote Selam,299
+Goba,Metu,907
+Goba,Addis Ababa,860
+Robe,Negele,118
+Robe,Gimbi,739
+Robe,Sodo,908
+Robe,Wolkite,333
+Robe,Hosaena,536
+Robe,Lalibela,242
+Negele,Moyale,386
+Negele,Shashamane,655
+Negele,Shashemene,939
+Negele,Woldia,407
+Negele,Finote Selam,271
+Negele,Ambo,393
+Moyale,Yabelo,249
+Moyale,Jinka,534
+Moyale,Woliso,514
+Moyale,Negele,508
+Moyale,Axum,397
+Moyale,Shire,717
+Yabelo,Konso,137
+Yabelo,Hosaena,348
+Yabelo,Asella,378
+Yabelo,Hosaena,139
+Yabelo,Finote Selam,632
+Konso,Jinka,319
+Konso,Shashamane,135
+Konso,Wolkite,617
+Konso,Asella,637
+Konso,Addis Ababa,302
+Jinka,Axum,104
+Jinka,Bahir Dar,576
+Jinka,Dessie,677
+Jinka,Tepi,749
+Jinka,Woldia,301
+Jinka,Shire,971
+Axum,Adwa,225
+Axum,Bishoftu,717
+Axum,Debre Birhan,440
+Axum,Asella,938
+Axum,Mekelle,354
+Axum,Hosaena,924
+Adwa,Shire,422
+Adwa,Jimma,244
+Adwa,Wolkite,839
+Adwa,Shashamane,732
+Adwa,Lalibela,878
+Adwa,Moyale,286
+Shire,Humera,89
+Shire,Yabelo,918
+Shire,Shashamane,822
+Shire,Butajira,677
+Shire,Negele,584
+Shire,Debre Markos,536
+Humera,Lalibela,258
+Humera,Ambo,893
+Humera,Shashamane,239
+Humera,Gambela,116
+Humera,Arba Minch,355
+Humera,Robe,165
+Lalibela,Woldia,103
+Lalibela,Gambela,592
+Lalibela,Jijiga,446
+Lalibela,Debre Markos,284
+Lalibela,Konso,743
+Lalibela,Gore,549
+Woldia,Kombolcha,247
+Woldia,Hawassa,285
+Woldia,Gondar,654
+Woldia,Gambela,339
+Woldia,Woliso,471
+Woldia,Humera,477
+Kombolcha,Debre Birhan,93
+Kombolcha,Wolkite,167
+Kombolcha,Gimbi,346
+Kombolcha,Konso,257
+Kombolcha,Wolkite,448
+Kombolcha,Gambela,312
+Debre Birhan,Debre Markos,157
+Debre Birhan,Addis Ababa,226
+Debre Birhan,Dilla,467
+Debre Birhan,Metu,456
+Debre Birhan,Mekelle,61
+Debre Markos,Finote Selam,443
+Debre Markos,Woldia,177
+Debre Markos,Yirgalem,537
+Debre Markos,Ziway,340
+Debre Markos,Jinka,574
+Debre Markos,Addis Ababa,910
+Finote Selam,Addis Ababa,117
+Finote Selam,Gondar,305
+Finote Selam,Dire Dawa,656
+Finote Selam,Debre Markos,551
+Finote Selam,Woliso,144
+Finote Selam,Nekemte,256

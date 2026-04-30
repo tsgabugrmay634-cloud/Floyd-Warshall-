@@ -1,0 +1,42 @@
+
+[Query] Addis Ababa --> Mekelle
+Shortest Distance : 287 km
+Estimated Fare : ETB 4305
+Estimated ETA : 3.6 hours
+Route: Addis Ababa -> Debre Birhan -> Mekelle
+
+[Query] Addis Ababa --> Gondar
+Shortest Distance : 364 km
+Estimated Fare : ETB 5460
+Estimated ETA : 4.5 hours
+Route: Addis Ababa -> Shashemene -> Hawassa -> Gondar
+
+[Query] Dire Dawa --> Jimma
+Shortest Distance : 700 km
+Estimated Fare : ETB 10500
+Estimated ETA : 8.8 hours
+Route: Dire Dawa -> Addis Ababa -> Finote Selam -> Woliso -> Jimma
+
+[Query] Hawassa --> Bahir Dar
+Shortest Distance : 182 km
+Estimated Fare : ETB 2730
+Estimated ETA : 2.3 hours
+Route: Hawassa -> Bahir Dar
+
+[Query] Axum --> Gambela
+Shortest Distance : 431 km
+Estimated Fare : ETB 6465
+Estimated ETA : 5.4 hours
+Route: Axum -> Metu -> Gambela
+
+[Query] Moyale --> Addis Ababa
+Shortest Distance : 585 km
+Estimated Fare : ETB 8775
+Estimated ETA : 7.3 hours
+Route: Moyale -> Butajira -> Woliso -> Finote Selam -> Addis Ababa
+
+[Query] Lalibela --> Hawassa
+Shortest Distance : 388 km
+Estimated Fare : ETB 5820
+Estimated ETA : 4.8 hours
+Route: Lalibela -> Woldia -> Hawassa
